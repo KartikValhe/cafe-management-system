@@ -1,0 +1,22 @@
+database cms;
+
+create table user(id int AUTO_INCREMENT primary key,
+    -> name varchar(200),
+    -> email varchar(200),
+    -> mobilenumber varchar(10),
+    -> address varchar(200),
+    -> password varchar(200),
+    -> securityquestion varchar(200),
+    -> answer varchar(200),
+    -> status varchar(20),
+    -> UNIQUE (email)
+    -> );
+
+CREATE TABLE users (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(200), email VARCHAR(200) UNIQUE, mobilenumber VARCHAR(10), address VARCHAR(200), password VARCHAR(200), securityquestion VARCHAR(200), answer VARCHAR(200), access VARCHAR(20));
+
+
+create table admin(email varchar(200) primary key, password varchar(200));
+
+create table category(id int auto_increment primary key, name varchar(200 not null);
+
+create table product(id int auto_increment primary key, name varchar(200), category varchar(200), price varchar(200));

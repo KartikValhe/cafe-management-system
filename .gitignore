@@ -1,0 +1,32 @@
+# NetBeans / Java build artifacts
+build/
+nbproject/private/
+nbproject/private.xml
+nbproject/config.properties
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local configuration
+*.local
